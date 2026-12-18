@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="box">
+        <h1>Prediction Result</h1>
+        <p>Predicted popularity (0 to 100):</p>
+        <p class="result">{{ prediction }}</p>
+
+        <h3>Your input</h3>
+        <table>
+            {% for name, value in values.items() %}
+            <tr><td>{{ name }}</td><td>{{ value }}</td></tr>
+            {% endfor %}
+        </table>
+
+        <a href="/">Predict again</a>
+    </div>
+</body>
+</html>
